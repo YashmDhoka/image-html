@@ -1,0 +1,28 @@
+{
+ "slug": "security-audit",
+ "tag": "Cybersecurity audit",
+ "slides": [
+  {
+   "html": "<div class=\"kicker\">Website &amp; app security audit</div><h1>Has anyone checked your app for holes?</h1><p>4 signs it's time for a cybersecurity audit, and what one should cover.</p>"
+  },
+  {
+   "html": "<div class=\"kicker\">In short</div><div class=\"card\"><p>A cybersecurity audit is a structured review of your website, apps and infrastructure to <b>find weaknesses before attackers do</b>.<br><br>It ends with a ranked list of findings and fixes your team can act on.</p></div>"
+  },
+  {
+   "html": "<div class=\"kicker\">4 signs you need one</div><div class=\"rows\"><div class=\"row\"><b>01</b><span>A customer or investor has asked for a security review.</span></div><div class=\"row\"><b>02</b><span>You're about to launch, or the app has never been reviewed.</span></div><div class=\"row\"><b>03</b><span>Nobody is sure who has access to which systems.</span></div><div class=\"row\"><b>04</b><span>You've had a breach, a spam injection or a suspicious login.</span></div></div>"
+  },
+  {
+   "html": "<div class=\"kicker\">What we review</div><div class=\"rows\"><div class=\"row\"><b>→</b><span><strong>Web &amp; API:</strong> login, sessions, access control, input handling</span></div><div class=\"row\"><b>→</b><span><strong>Mobile apps:</strong> local storage, network traffic, API keys</span></div><div class=\"row\"><b>→</b><span><strong>Configuration:</strong> security headers, TLS, CORS, DNS</span></div><div class=\"row\"><b>→</b><span><strong>Dependencies:</strong> known vulnerabilities, with upgrade paths</span></div><div class=\"row\"><b>→</b><span><strong>Secrets &amp; access:</strong> exposed keys, over-broad permissions</span></div></div>"
+  },
+  {
+   "html": "<div class=\"kicker\">How it works</div><div class=\"rows\"><div class=\"row\"><b>01</b><span><strong>Scope:</strong> systems, rules and timing agreed in writing</span></div><div class=\"row\"><b>02</b><span><strong>Review &amp; test:</strong> against OWASP Top 10, ASVS and MASVS</span></div><div class=\"row\"><b>03</b><span><strong>Report:</strong> findings ranked by risk, in plain language</span></div><div class=\"row\"><b>04</b><span><strong>Fix &amp; re-test:</strong> we can fix what we find, then confirm it holds</span></div></div>"
+  },
+  {
+   "html": "<div class=\"kicker\">Straight answers</div><h2>Will it break our live site?</h2><p>Testing is scoped, scheduled and run on a staging copy where possible.</p><h2>Do we get a certificate?</h2><p>No. We're not a certification body. The report supports your compliance work and customer questionnaires.</p>"
+  },
+  {
+   "dark": true,
+   "html": "<div class=\"kicker\">Launching soon, or never reviewed?</div><h2>Find the weak spots before someone else does.</h2><p>Tell us what you run. We'll suggest a scope. anekant.tech</p><div><span class=\"cta\">DM “SECURE”</span></div>"
+  }
+ ]
+}

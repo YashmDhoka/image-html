@@ -1,0 +1,10 @@
+{
+ "page": "/tmp/claude-0/-home-claude/46659d5b-2e7a-52a4-9348-e8d45c2a3b8f/scratchpad/ai_full.png",
+ "captions": [
+  {"kicker": "AI for your business", "headline": "Your team answers the same questions <span style=\"color:#FF4415\">every day?</span>", "start": 0, "end": 2.8, "scroll_to": 0},
+  {"kicker": "01 · Inside your tools", "headline": "AI in your ERP, CRM and WhatsApp.", "body": "Drafted replies, summaries, data from invoices.", "start": 2.8, "end": 5.4, "scroll_to": 1900},
+  {"kicker": "02 · Your documents", "headline": "Answers from your own files.", "body": "With a link to the source, so people can check.", "start": 5.4, "end": 8.0, "scroll_to": 2380},
+  {"kicker": "03 · Pilot first", "headline": "One narrow task. Measured. Then rolled out.", "body": "And we tell you where AI is the wrong tool.", "start": 8.0, "end": 10.6, "scroll_to": 3860}
+ ],
+ "end": {"kicker": "AI development & automation", "headline": "DM us “AI”.", "body": "Tell us the task that eats your team's week.", "seconds": 3.6}
+}
