@@ -1,5 +1,58 @@
 # Anekant Tech — Instagram playbook (@anekant.tech)
 
+## Review results — Nov 2026
+*Month-end review of the 31 Oct – 29 Nov test, written 30 Nov 2026 from Metricool (brand 7751624, Asia/Kolkata). Lifetime per-post totals as of 30 Nov. Supersedes the per-week notes further down where they differ.*
+
+**What went out:** 9 of 13 planned slots published (6 carousels, 3 normal Reels). Never published: Tue 3 Nov and Thu 5 Nov (drafts never approved), Sat 7 Nov and Thu 12 Nov (Trial Reels rejected: account below Instagram's follower requirement). **No Trial Reel ever published**, so Trial Reels can't be compared with anything.
+
+| Date (IST) | Format | Topic cluster | Reach | Views | Likes | Comments | Saves | Shares | Follows |
+|---|---|---|---|---|---|---|---|---|---|
+| Sat 31 Oct 18:30 | Reel (Emerald Earring, first normal Reel) | showcase | 24 | 32 | 0 | 0 | 0 | 0 | n/a |
+| Tue 10 Nov 18:30 | Carousel: Flutter vs React Native | decision guide | 3 | 16 | 0 | 0 | 0 | 0 | 0 |
+| Sat 14 Nov 18:30 | Carousel: ERP build vs buy | decision guide | 6 | 23 | 0 | 0 | 0 | 0 | 0 |
+| Tue 17 Nov 21:30 | Carousel: What is scrollytelling? | showcase | 5 | 15 | 1 | 0 | 0 | 0 | 0 |
+| Thu 19 Nov 18:30 | Reel (Emerald phone mockup, sound) | showcase | 24 | 30 | 0 | 0 | 0 | 0 | n/a |
+| Sat 21 Nov 21:30 | Carousel: Headless CMS vs WordPress | decision guide | 3 | 23 | 0 | 0 | 0 | 0 | 0 |
+| Tue 24 Nov 18:30 | Reel (text): 5 signs your website is losing buyers | web perf & SEO | 2 | 3 | 0 | 0 | 0 | 0 | n/a |
+| Thu 26 Nov 21:30 | Carousel: WhatsApp API in your CRM | decision guide | 3 | 16 | 0 | 0 | 0 | 0 | 0 |
+| Sat 28 Nov 21:30 | Carousel: How to write a software brief | decision guide | 4 | 11 | 0 | 0 | 0 | 0 | 0 |
+
+Reel watch data: average watch time 2.5 s (31 Oct, skip rate 95.8%), 3.8 s (19 Nov, skip rate 72%), 2.3 s (24 Nov, skip rate 50% of 2 viewers).
+Account, 31 Oct – 29 Nov: views 188, reach 73 (sums of daily values), accounts engaged 1 (17 Nov), followers 10 → 11 (low of 8 on 10–16 Nov).
+**Not available:** profile visits and website clicks (Metricool marks both deprecated; they return no data), per-Reel follows, followers gained/lost (empty), and audience country/city (Metricool returned no rows; Instagram usually only reports demographics above ~100 followers *(unverified)*). So we can't say how much of the audience is US/UK/EU.
+
+### What the data says
+**Clear:**
+1. **Showcase Reels are the only posts that reach new people.** Both Emerald Earring Reels reached 24 accounts each; the six carousels reached 3–6 (average 4); the text Reel reached 2. With 8–11 followers, 24 reach means Instagram showed those Reels beyond the follower base; carousels barely left it.
+2. **Plain text Reels don't work here.** "5 signs" got 3 views / 2 reach, the weakest post of the month, below every carousel.
+3. **No post earned a save, share, comment or follow.** The month's total engagement is 1 like (scrollytelling carousel). The main signals we planned to judge on are all zero, so nothing can be ranked on them yet. Nothing in the data points to a lead.
+
+**Too small to call (differences of 1–4 accounts on single-digit reach):**
+- **18:30 vs 21:30:** carousels at 18:30 averaged reach 4.5 / views 19.5 (2 posts); at 21:30, 3.8 / 16.3 (4 posts). All three Reels ran at 18:30, so Reels can't be split by time.
+- **Saturday vs Tue/Thu:** Saturday carousels averaged reach 4.3 / views 19 (3 posts); Tue/Thu carousels 3.7 / 15.7 (3 posts). No real gap.
+- **Topic clusters:** showcase content did best, but that is mostly the Reel format (the showcase carousel reached 5, same as the decision guides' 3–6). Decision guides vs web perf & SEO can't be separated: only one SEO post, and it was the weak text-Reel format.
+- **Reel hooks:** 19 Nov's phone mockup held viewers longer than 31 Oct (3.8 s vs 2.5 s, skip rate 72% vs 96%) with the same reach. Promising, but one pair.
+
+**Metricool best time to post (week of 1 Dec, Instagram, IST):** on Tue–Fri the highest scores are 10:00–12:00, with a second peak at 18:00 (Tue 4788, Thu 5078); 21:00 scores about a third of that (Tue 1704, Thu 1834). Saturday and Sunday score about half of weekdays. These are Metricool's estimates, likely based on general activity rather than our 11 followers *(unverified)*; 10:00 IST is the middle of the night in the US and early morning in the UK, so it doesn't suit the target audience.
+
+### December plan
+- **Posts per week: 2, Tuesday and Thursday** (max 8 a month, Yash's 23 Nov rule). The test gives no reason to post more: volume didn't move reach, the Reel format did. No Saturday posts.
+- **Format mix: about 3 Reels to 1 carousel.** Reels are phone-mockup scroll Reels only (Emerald Earring or anekant.tech service pages via `make_site_reel.py`). **Stop making plain text Reels.** Keep at most one carousel every second week, for profile depth and saves, not reach.
+- **Time: 18:30 IST for all new posts** (13:00 UK, 08:00 US East). It matches Metricool's evening peak and had the only Reels data. 3 Dec and 10 Dec stay at 21:30 as scheduled (two more data points), then stop using 21:30.
+- **Double down on:** scroll-driven product pages / website showcase (the only content that reached past followers), and service pages shown as real pages scrolling in a phone.
+- **Drop:** text-only Reels; carousels as the main format; Saturday slots. Decision-guide topics (ERP, CRM, CMS, apps) can stay, but as site-scroll Reels of the matching service page rather than carousels.
+- **Hooks:** keep the 19 Nov pattern: a bold claim on the finished visual in the first second, then the thumb-scroll. Track average watch time and skip rate per Reel.
+- **Next review:** end of December, same table. Judge on reach first until saves/shares/follows are above zero.
+- **Paid boost (recommendation only, Yash decides):** worth one small, capped test. Organic reach is ~24 people per good Reel and we have no audience-country data, so a boost of the 19 Nov Emerald phone Reel to US/UK only, for about 5–7 days, is the cheapest way to learn whether the target audience saves, follows or DMs. Judge it on follows, profile actions and DMs, not views. Budget and whether to do it at all are Yash's call.
+
+| Week | Tue | Thu |
+|---|---|---|
+| 1 (1 & 3 Dec) | ✅ Reel (text): App maintenance after launch (DM APP) — 18:30, scheduled; last text Reel, leave as is | ✅ Reel (site scroll): Technical SEO audit (DM AUDIT) — 21:30, scheduled |
+| 2 (8 & 10 Dec) | ✅ Reel (site scroll): AI development & automation (DM AI) — 18:30, scheduled | ✅ Carousel: Cybersecurity audit, 4 signs (DM SECURE) — 21:30, scheduled |
+| 3 (15 & 17 Dec) | Reel: Core Web Vitals (DM SPEED) — 18:30. Scheduled as a text Reel; **rebuild as a site-scroll Reel** (SEO & AEO or website development page) before 15 Dec, same caption | Reel (Emerald phone mockup, new hook): website development / scroll-driven product pages (DM SCROLL) — 18:30 |
+| 4 (22 & 24 Dec) | Reel (site scroll): Custom ERP service page, `services/erp-development` (DM ERP) — 18:30 | Reel (site scroll): Mobile app development service page, `services/mobile-app-development` (DM APP) — 18:30 (8th December post; no posts 29 or 31 Dec) |
+
+
 Account owner: Yash Dhoka, founder of Anekant Tech (https://anekant.tech), Pune, India.
 Anekant builds bespoke websites (incl. 3D / scrollytelling product pages), Flutter apps, custom software,
 custom ERP, custom CRM, headless CMS and UI/UX design systems, with zero vendor lock-in.
