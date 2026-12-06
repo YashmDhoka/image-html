@@ -1,0 +1,10 @@
+{
+ "page": "/tmp/claude-0/-home-claude/20f326e0-da5e-57f8-918f-542bb644995f/scratchpad/web_full.png",
+ "captions": [
+  {"kicker": "Website speed · Core Web Vitals", "headline": "Your website has about <span style=\"color:#FF4415\">2.5 seconds.</span>", "start": 0, "end": 2.8, "scroll_to": 0},
+  {"kicker": "LCP · Loading", "headline": "Main content on screen in 2.5 s or less.", "body": "Google's “good” threshold, on real visitors.", "start": 2.8, "end": 5.4, "scroll_to": 1720},
+  {"kicker": "INP · CLS", "headline": "Reacts in 200 ms. Doesn't jump around.", "body": "Taps answered fast. Layout shift 0.1 or less.", "start": 5.4, "end": 8.0, "scroll_to": 2200},
+  {"kicker": "How we build", "headline": "Tuned for Core Web Vitals before launch.", "body": "Then run a Lighthouse audit on it yourself.", "start": 8.0, "end": 10.6, "scroll_to": 3690}
+ ],
+ "end": {"kicker": "Website speed", "headline": "DM us “SPEED”.", "body": "Want a second pair of eyes on your site's speed?", "seconds": 3.6}
+}
