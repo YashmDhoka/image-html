@@ -47,9 +47,9 @@ Account, 31 Oct – 29 Nov: views 188, reach 73 (sums of daily values), accounts
 
 | Week | Tue | Thu |
 |---|---|---|
-| 1 (1 & 3 Dec) | ✅ Reel (text): App maintenance after launch (DM APP) — 18:30, scheduled; last text Reel, leave as is | ✅ Reel (site scroll): Technical SEO audit (DM AUDIT) — 21:30, scheduled |
+| 1 (1 & 3 Dec) ✅ both published | ✅ Reel (text): App maintenance after launch (DM APP) — 18:30, published (25 views / 16 reach day one) | ✅ Reel (site scroll): Technical SEO audit (DM AUDIT) — 21:30, published (11 views / 7 reach, 1 interaction day one) |
 | 2 (8 & 10 Dec) | ✅ Reel (site scroll): AI development & automation (DM AI) — 18:30, scheduled | ✅ Carousel: Cybersecurity audit, 4 signs (DM SECURE) — 21:30, scheduled |
-| 3 (15 & 17 Dec) | Reel: Core Web Vitals (DM SPEED) — 18:30. Scheduled as a text Reel; **rebuild as a site-scroll Reel** (SEO & AEO or website development page) before 15 Dec, same caption | Reel (Emerald phone mockup, new hook): website development / scroll-driven product pages (DM SCROLL) — 18:30 |
+| 3 (15 & 17 Dec) | ✅ Reel (site scroll, website development page): Core Web Vitals (DM SPEED, seed 41) — 18:30, scheduled; rebuilt 6 Dec from the text Reel, same caption (`2026-12-w3/cwv-site-reel.mp4`) | ✅ Reel (Emerald phone mockup, new hook "Scroll down. The earring builds itself."): scroll-driven product pages (DM SCROLL, seed 43, isAiGenerated) — 18:30, scheduled |
 | 4 (22 & 24 Dec) | Reel (site scroll): Custom ERP service page, `services/erp-development` (DM ERP) — 18:30 | Reel (site scroll): Mobile app development service page, `services/mobile-app-development` (DM APP) — 18:30 (8th December post; no posts 29 or 31 Dec) |
 
 
@@ -76,9 +76,9 @@ Variables being tested — keep them balanced so the month-end review can compar
 | 2 (7, 10 & 12 Nov) | ⚠️ Trial Reel FAILED (moved to Thu 19 Nov as a normal Reel) | Carousel: Flutter vs React Native — 18:30 (published) | ⚠️ Trial Reel FAILED (moved to Thu 3 Dec as a normal Reel) |
 | 3 (14, 17 & 19 Nov) ✅ all published | Carousel: Custom ERP build vs buy, 5 questions — 18:30 (published; 20 views / 4 reach) | Carousel: What is scrollytelling? — 21:30 (published; 12 views / 3 reach) | Reel: Emerald Earring "This product page has no video in it" (phone mockup, sound) — 18:30 (published; 30 views / 23 reach) |
 | 4 (21, 24 & 26 Nov) ✅ all published | Carousel: Headless CMS vs WordPress (DM HEADLESS) — 21:30 (published; 23 feed views / 3 reach day one) | Reel (text): 5 signs your website is losing buyers (DM WEBSITE) — 18:30 (published; 3 views / 2 reach day one) | Carousel: WhatsApp Business API inside your CRM (DM WHATSAPP) — 21:30 (published; 16 feed views / 3 reach day one) |
-| 5 (28 Nov, 1 & 3 Dec) ✅ scheduled | ✅ Carousel: How to write a software brief — 21:30 (published 28 Nov; 7 views / 3 reach day one) | ✅ Reel (text): App maintenance after launch, what nobody budgets for (DM APP, seed 17) — 18:30 | ✅ Reel (site scroll): Technical SEO audit, SEO & AEO service page (DM AUDIT, seed 23) — 21:30 (added 23 Nov at Yash's request) |
+| 5 (28 Nov, 1 & 3 Dec) ✅ all published | ✅ Carousel: How to write a software brief — 21:30 (published 28 Nov; 7 views / 3 reach day one) | ✅ Reel (text): App maintenance after launch, what nobody budgets for (DM APP, seed 17) — 18:30 | ✅ Reel (site scroll): Technical SEO audit, SEO & AEO service page (DM AUDIT, seed 23) — 21:30 (added 23 Nov at Yash's request) |
 | 6 (8 & 10 Dec, Tue/Thu only) | — (left empty, see note below) | ✅ Reel (site scroll): AI development & automation service page (DM AI, seed 31) — 18:30 | ✅ Carousel: Cybersecurity audit, 4 signs you need one (DM SECURE, 7 slides) — 21:30 |
-| 7 (15 & 17 Dec) | — | ✅ Reel (text): Core Web Vitals, "your site has 2.5 seconds" (DM SPEED) — 18:30 (moved from 3 Dec) | Service post — 21:30 |
+| 7 (12, 15 & 17 Dec) | — (left empty, see note below) | ✅ Reel (site scroll): Core Web Vitals (DM SPEED) — 18:30 (rebuilt 6 Dec) | ✅ Reel (Emerald phone): scroll-driven product pages (DM SCROLL) — 18:30 |
 | 8 (22 & 24 Dec) | — | Service post | Service post (8th of December; no posts 29/31 Dec) |
 
 Source material: the Insights articles at https://anekant.tech/insights (also in the private repo
@@ -88,7 +88,7 @@ to /samples — do not promote them. Emerald frames: anekant_website/assets/emer
 (1280x720). They carry a small sparkle mark bottom-right — always crop it out (centre crop x=280..1000).
 Posts that use these frames are set `isAiGenerated: true`.
 
-> **Open question for Yash (29 Nov):** the Sunday scheduled task's stored prompt still says "exactly three a week, Sat/Tue/Thu" (6 Nov), which conflicts with the 23 Nov rule below. The 29 Nov run followed the newer rule and left Sat 5 Dec empty. Update the scheduled task prompt (or tell the run which rule wins) to clear this up.
+> **Open question for Yash (29 Nov):** the Sunday scheduled task's stored prompt still says "exactly three a week, Sat/Tue/Thu" (6 Nov), which conflicts with the 23 Nov rule below. The 29 Nov run followed the newer rule and left Sat 5 Dec empty. Update the scheduled task prompt (or tell the run which rule wins) to clear this up. **Still open on 6 Dec:** the prompt is unchanged; the 6 Dec run again followed the 23 Nov rule, left Sat 12 Dec empty and asked Yash again.
 
 ## Posting rules (Yash, 23 Nov 2026, replaces the 3-a-week rule from December)
 - **Maximum 8 posts per calendar month.** From 1 Dec: **two a week, Tuesday and Thursday**, never other days, never two on one day.
@@ -127,6 +127,7 @@ The account is new (≈10 followers), so Instagram has little signal on who to s
 - 7–14 Nov: account views 17, reach 3; feed posts 2 (10 Nov Flutter vs RN carousel: 16 views / 2 reach; 14 Nov ERP carousel: 1 view on day one); Reels published 0 (both Trial Reels failed); followers 10 → 8.
 - 14–21 Nov: account views 90, reach 31 (sum of daily); content 4 published (3 carousels, 1 Reel), 0 failures; Emerald Reel 30 views / 23 reach (best so far, first normal Reel with sound + hook) vs carousels 12–20 views / 2–4 reach; followers 8 → 10.
 - 21–28 Nov: account views 64, reach 16 (sum of daily); content 4 published (3 carousels, 1 Reel), 0 failures; feed-post views on publish day 23 / 16 / 7 (Headless CMS 21 Nov, WhatsApp CRM 26 Nov, Software brief 28 Nov); 5-signs text Reel 3 views / 2 reach (weakest so far: plain text Reels underperform the phone/showcase Reel's 30 views); followers 10 → 11.
+- 28 Nov–5 Dec: account views 48, reach 28 (sum of daily); content 3 published (1 carousel, 2 Reels), 0 failures; publish-day values: software-brief carousel 11 views / 4 reach (28 Nov), app-maintenance text Reel 25 views / 16 reach (1 Dec), SEO-audit site-scroll Reel 11 views / 7 reach, 1 interaction, 1 account engaged (3 Dec); no post on Sat 5 Dec (Tue/Thu rule); followers 11 → 11.
 
 ## Visual style (matches the website)
 Paper #EFECE4, ink #0D0D0D, muted #6B675E, signal orange #FF4415, font Manrope (ExtraBold 800 for
