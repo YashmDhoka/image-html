@@ -1,0 +1,10 @@
+{
+ "page": "/tmp/claude-0/-home-claude/e20cfa3a-751a-5292-8ec8-3fc86947ac08/scratchpad/mobile-app-development.png",
+ "captions": [
+  {"kicker": "Flutter app development", "headline": "One codebase. <span style=\"color:#FF4415\">iOS and Android.</span>", "start": 0, "end": 2.8, "scroll_to": 0},
+  {"kicker": "01 · End to end", "headline": "Design, app, backend, store launch.", "body": "Push, payments and admin dashboards included.", "start": 2.8, "end": 5.4, "scroll_to": 1795},
+  {"kicker": "02 · Offline-first", "headline": "Keeps working on poor networks.", "body": "Local storage and background sync for field teams.", "start": 5.4, "end": 8.0, "scroll_to": 2265},
+  {"kicker": "03 · Sprint-based", "headline": "Test builds on your phone every two weeks.", "body": "Via TestFlight and Play internal testing.", "start": 8.0, "end": 10.6, "scroll_to": 3650}
+ ],
+ "end": {"kicker": "Mobile app development", "headline": "DM us “APP”.", "body": "Tell us what your app needs to do.", "seconds": 3.6}
+}

@@ -1,0 +1,10 @@
+{
+ "page": "/tmp/claude-0/-home-claude/e20cfa3a-751a-5292-8ec8-3fc86947ac08/scratchpad/erp-development.png",
+ "captions": [
+  {"kicker": "Custom ERP software", "headline": "Stock in your system never matches the <span style=\"color:#FF4415\">shelf?</span>", "start": 0, "end": 2.8, "scroll_to": 0},
+  {"kicker": "01 · Built around you", "headline": "Inventory, purchasing, production, sales.", "body": "Modules built around how you already work.", "start": 2.8, "end": 5.4, "scroll_to": 1910},
+  {"kicker": "02 · You own it", "headline": "No per-user licence fees.", "body": "Source code in a repository in your account.", "start": 5.4, "end": 8.0, "scroll_to": 3235},
+  {"kicker": "03 · Phased build", "headline": "The highest-pain module goes live first.", "body": "Old and new run side by side until numbers match.", "start": 8.0, "end": 10.6, "scroll_to": 4610}
+ ],
+ "end": {"kicker": "Custom ERP development", "headline": "DM us “ERP”.", "body": "Tell us where your operations hurt most.", "seconds": 3.6}
+}
