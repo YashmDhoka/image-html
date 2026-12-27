@@ -1,0 +1,31 @@
+{
+"slug": "data",
+"tag": "Data & analytics",
+"slides": [
+{
+"html": "<div class=\"kicker\">Data &amp; analytics</div><h1>Two teams. Two different numbers.</h1><p>4 signs your business needs one reliable place for its figures.</p>"
+},
+{
+"html": "<div class=\"num\">01</div><h2>Monthly reports are built by hand.</h2><p>Someone exports from each system and stitches it together in spreadsheets, every single month.</p>"
+},
+{
+"html": "<div class=\"num\">02</div><h2>Sales and finance quote different figures.</h2><p>Nobody wrote down what “revenue” or “margin” means, so each report counts it its own way.</p>"
+},
+{
+"html": "<div class=\"num\">03</div><h2>Running a report slows the live system.</h2><p>Heavy queries hit the same database your team works in all day.</p>"
+},
+{
+"html": "<div class=\"num\">04</div><h2>Your data sits in tools that don't talk.</h2><p>ERP, CRM, accounting, ads and spreadsheets, each with its own version of the truth.</p>"
+},
+{
+"html": "<div class=\"kicker\">What we build</div><h2>One place for your figures.</h2><div class=\"rows\" style=\"margin-top:40px\"><div class=\"row\"><b>01</b><span>Pipelines: <span style=\"font-weight:500\">scheduled imports, with checks for missing or bad data.</span></span></div><div class=\"row\"><b>02</b><span>Warehouse: <span style=\"font-weight:500\">PostgreSQL or ClickHouse, separate from your live systems.</span></span></div><div class=\"row\"><b>03</b><span>Metric definitions: <span style=\"font-weight:500\">agreed with the people who use them.</span></span></div><div class=\"row\"><b>04</b><span>Dashboards: <span style=\"font-weight:500\">plus scheduled reports by email or WhatsApp.</span></span></div></div>"
+},
+{
+"html": "<div class=\"kicker\">You own it</div><h2>Your data, your warehouse, your reports.</h2><p>The warehouse runs in your cloud account and the pipeline code lives in your repository. Already use a BI tool? We can feed it instead.</p>"
+},
+{
+"dark": true,
+"html": "<div class=\"kicker\">Reconciling reports by hand?</div><h2>Tell us which numbers never match.</h2><p>We'll reply with questions and a suggested approach. DM us or visit anekant.tech</p><div><span class=\"cta\">DM “DATA”</span></div>"
+}
+]
+}

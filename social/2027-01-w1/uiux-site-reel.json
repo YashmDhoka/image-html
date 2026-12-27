@@ -1,0 +1,10 @@
+{
+ "page": "/tmp/claude-0/-home-claude/88c81146-8fa0-554d-a8a3-1ac8b9aa35d7/scratchpad/ui-ux-design.png",
+ "captions": [
+  {"kicker": "UI/UX design & design systems", "headline": "Every screen in your product looks slightly <span style=\"color:#FF4415\">different?</span>", "start": 0, "end": 2.8, "scroll_to": 0},
+  {"kicker": "01 · Flows first", "headline": "Research, flows, prototypes, UI.", "body": "Every key journey agreed before visual design.", "start": 2.8, "end": 5.4, "scroll_to": 1770},
+  {"kicker": "02 · Design system", "headline": "Tokens and components, in Figma and code.", "body": "Mirrored in Flutter or React.", "start": 5.4, "end": 8.0, "scroll_to": 2540},
+  {"kicker": "03 · Same team builds", "headline": "What you approve is what ships.", "body": "Working components, not just pictures.", "start": 8.0, "end": 10.6, "scroll_to": 3560}
+ ],
+ "end": {"kicker": "UI/UX design", "headline": "DM us “DESIGN”.", "body": "Tell us which screens feel off.", "seconds": 3.6}
+}
